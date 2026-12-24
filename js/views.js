@@ -236,6 +236,7 @@ function settings() {
     </section>
     <section class="card s6"><h2>Help</h2>
       <div class="sumline"><span>Put Up Next on my home screen</span><button type="button" class="btn text small" data-act="install-help">Show me</button></div>
+      <div class="sumline"><span>More from Dear Agneta &#9825;<span class="sub muted small" style="display:block;font-weight:600">Planners, trackers and apps in the same calm style</span></span><a class="btn text small" href="https://dearagneta.etsy.com" target="_blank" rel="noopener">See the shop</a></div>
       <div class="sumline"><span>Questions or ideas</span><a class="btn text small" href="${ETSY_URL}" target="_blank" rel="noopener">Message Dear Agneta</a></div>
       ${app.demo ? "" : `<div class="sumline"><span>Start over (erase everything on this device)</span><button type="button" class="btn danger small" data-act="erase">Erase</button></div>`}
       <p class="small muted" style="margin-top:.8rem">Up Next ${APP_VERSION} &middot; by Dear Agneta &middot; series data and posters from <a href="https://www.tvmaze.com" target="_blank" rel="noopener">TVmaze</a> (CC BY-SA) &middot; film details from <a href="https://www.wikidata.org" target="_blank" rel="noopener">Wikidata</a> (CC0).</p>
